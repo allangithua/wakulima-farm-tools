@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wakulima Farm Tools Ltd.</title>
+  <style>
+    /* Small, efficient CSS reset & layout */
+    body { font-family: sans-serif; line-height: 1.5; color: #222; margin: 0; background: #fafafa; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 15px; }
+    .hero { background: #1b4d3e; color: #fff; padding: 30px 15px; text-align: center; border-radius: 4px; }
+    
+    /* Layout patterns */
+    .equipment-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 15px; margin: 20px 0; }
+    .equipment-card { background: #fff; padding: 15px; border: 1px solid #ddd; border-radius: 4px; }
+    .services-wrap { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+    
+    /* Elements & Typography */
+    h2 { border-bottom: 2px solid #1b4d3e; padding-bottom: 5px; color: #1b4d3e; margin-top: 30px; }
+    .num { background: #1b4d3e; color: #fff; padding: 2px 7px; border-radius: 50%; font-size: 0.85em; margin-right: 5px; }
+    .name { font-weight: bold; }
+    img { width: 100%; max-height: 300px; object-fit: cover; border-radius: 4px; }
+    .photo, .services-list { flex: 1 1 280px; }
+    footer { text-align: center; margin-top: 40px; padding-top: 15px; border-top: 1px solid #ddd; font-size: 0.9em; color: #666; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    
+    <div class="hero">
+      <h1>Wakulima Farm Tools Ltd.</h1>
+      <p class="tagline">Equipping Kenya's Farmers, Field by Field</p>
+    </div>
+
+    <div class="content">
+      <h2 class="section-title">Farm Equipment</h2>
+      <div class="equipment-grid">
+        <div class="equipment-card">
+          <span><span class="num">1</span><span class="name">Tractor</span></span>
+          <ul>
+            <li>Massey Ferguson</li>
+            <li>John Deere</li>
+            <li>New Holland</li>
+          </ul>
+        </div>
+        <div class="equipment-card">
+          <span><span class="num">2</span><span class="name">Plough</span></span>
+        </div>
+        <div class="equipment-card">
+          <span><span class="num">3</span><span class="name">Harrow</span></span>
+        </div>
+        <div class="equipment-card">
+          <span><span class="num">4</span><span class="name">Water Pump</span></span>
+        </div>
+        <div class="equipment-card">
+          <span><span class="num">5</span><span class="name">Wheelbarrow</span></span>
+        </div>
+      </div>
+
+      <div class="feature-img">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tractor-agricultural-machine-cultivating-field.jpg" alt="Tractor at work in the field" />
+        <p><strong>Reliable tractors built for Kenya's farms</strong></p>
+      </div>
+
+      <h2 class="section-title">Services Offered</h2>
+      <div class="services-wrap">
+        <div class="photo">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/066%20Digging%20a%20hole%20with%20a%20shovel%20-%20gardening%20tools.jpg" alt="Farmer working with shovel and wheelbarrow" />
+        </div>
+        <div class="services-list">
+          <ul>
+            <li>Equipment Repair</li>
+            <li>Equipment Hire</li>
+            <li>Farm Consultation</li>
+            <li>Spare Parts Supply</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <strong>Wakulima Farm Tools Ltd.</strong> — Quality tools for productive farms
+    </footer>
+
+  </div>
+</body>
+</html>
